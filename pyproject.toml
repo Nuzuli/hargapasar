@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hargapasar"
+version = "0.1.0"
+description = "Baca dan cari harga pasar dari file JSON/CSV milik pengguna, tanpa dependensi"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.scripts]
+hargapasar = "hargapasar.cli:main"
+
+[tool.setuptools]
+packages = ["hargapasar"]
